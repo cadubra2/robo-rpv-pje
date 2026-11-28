@@ -1,0 +1,10 @@
+{
+  "_comentario": "Classificação (fictícia) das ordens de expedição sem ofício, por id do documento da decisão.",
+  "104003": {
+    "situacao": "aguardando",
+    "valor": 3200.0,
+    "credor": "FRANCISCA EXEMPLO",
+    "justificativa": "A decisão homologou os cálculos e mandou expedir RPV; nenhum ofício foi juntado ao PJe até a data da consulta.",
+    "trecho": "Expeça-se RPV em favor de FRANCISCA EXEMPLO no valor de R$ 3.200,00 (três mil e duzentos reais)."
+  }
+}

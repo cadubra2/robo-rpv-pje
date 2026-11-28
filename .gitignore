@@ -1,0 +1,28 @@
+# configuração real (o modelo é config.exemplo.ini) e variáveis de ambiente
+config.ini
+.env*
+
+# saídas do robô e da demonstração (documentos baixados, banco de estado, planilhas)
+saida/
+demo_saida/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.log
+*.xlsx
+tipos.json
+triagem.json
+
+# entradas reais (a lista de processos do escritório e as decisões da conferência)
+processos.pdf
+processos.xlsx
+/decisoes_conferencia.json
+/ordens_decisoes.json
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/

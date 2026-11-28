@@ -1,0 +1,36 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 1200 >>
+stream
+BT /F1 10 Tf 14 TL 50 800 Td (Escritório Exemplo Advocacia - Relatório de processos ativos) Tj T* (Gerado em 01/11/2026 - dados fictícios para demonstração) Tj T* () Tj T* (Pasta  Processo                      Classe                                   Comarca) Tj T* (001    0800101-00.2021.8.18.0001     Cumprimento de sentença \(Fazenda\)        Cidade Exemplo) Tj T* (002    0800102-00.2020.8.18.0002     Cumprimento de sentença \(Fazenda\)        Cidade Exemplo) Tj T* (003    0800103 - 00.2019.8.18.0003   Juizado Especial da Fazenda Pública      Cidade Exemplo) Tj T* (004    0800104-00.2022.8.18.0004     Cumprimento de sentença \(Fazenda\)        Cidade Exemplo) Tj T* (005    0800105-00.2023.8.18.0005     Procedimento comum cível                 Cidade Exemplo) Tj T* (006    0800106-00.2024.8.18.0006     Procedimento comum cível                 Cidade Exemplo) Tj T* (007    1000107-00.2023.4.01.4000     Procedimento comum \(Justiça Federal\)     Seção Judiciária) Tj T* (008    0800108-00.2024.8.18.0008     Cumprimento de sentença \(Fazenda\)        Cidade Exemplo) Tj T* () Tj T* (Apensos: 0800101-00.2021.8.18.0001 \(mesmo cliente, ver pasta 001\)) Tj T* (Total: 8 processos) Tj T* ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Title (Relatório de processos \(fictício\)) /Producer (gerar_exemplos.py) >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000001464 00000 n 
+0000001590 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R /Info 6 0 R >>
+startxref
+1686
+%%EOF

@@ -1,0 +1,10 @@
+{
+  "_comentario": "Decisões da conferência manual (fictícias), por id do documento. Aplicadas por cima da checagem automática.",
+  "108004": {
+    "total": 2400.0,
+    "conta": "Sim",
+    "credor": "LUCIA HELENA EXEMPLO",
+    "justificativa": "Valor bruto digitado como R$ 2.500,00, mas o extenso diz dois mil e quatrocentos reais e as parcelas somam R$ 2.400,00 (credor R$ 2.000,00 + sucumbência R$ 400,00). Vale R$ 2.400,00.",
+    "trecho": "Valor bruto: R$ 2.500,00 (dois mil e quatrocentos reais) ... Credor: LUCIA HELENA EXEMPLO Valor: R$ 2.000,00 ... Honorários Sucumbenciais ... Valor: R$ 400,00"
+  }
+}
